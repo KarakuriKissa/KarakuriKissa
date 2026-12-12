@@ -6,12 +6,12 @@
 |---|---|---|
 | TM Tools for Maya | Maya制作ツール一式 | [Maya版](https://karakuri-tools.karakurikissa.workers.dev/maya.html) |
 | TM Tools for Blender | Blender制作ツール一式 | [Blender版](https://karakuri-tools.karakurikissa.workers.dev/blender.html) |
-| PicoPin | 画面を撮る・録る・整える | [アプリ一覧](https://karakuri-apps.karakurikissa.workers.dev/) |
-| ReplayRecorder | 指定したアプリの起動をきっかけに録画 | [アプリ一覧](https://karakuri-apps.karakurikissa.workers.dev/) |
-| PokeShelf | アプリ・フォルダを並べるランチャー | [アプリ一覧](https://karakuri-apps.karakurikissa.workers.dev/) |
-| PetaMemo | デスクトップ付箋・タスク管理 | [アプリ一覧](https://karakuri-apps.karakurikissa.workers.dev/) |
-| Toolporter | PCの設定を次のPCへ持っていく | [アプリ一覧](https://karakuri-apps.karakurikissa.workers.dev/) |
-| フォルダーリコール | 開いているフォルダを記録して復元 | [アプリ一覧](https://karakuri-apps.karakurikissa.workers.dev/) |
+| PicoPin | 画面を撮る・録る・整える | [製品紹介](https://karakuri-apps.karakurikissa.workers.dev/picopin) |
+| ReplayRecorder | 指定したアプリの起動をきっかけに録画 | [アプリ一覧](https://karakuri-apps.karakurikissa.workers.dev/apps) |
+| PokeShelf | アプリ・フォルダを並べるランチャー | [製品紹介](https://karakuri-apps.karakurikissa.workers.dev/pokeshelf) |
+| PetaMemo | デスクトップ付箋・タスク管理 | [製品紹介](https://karakuri-apps.karakurikissa.workers.dev/petamemo) |
+| Toolporter | PCの設定を次のPCへ持っていく | [アプリ一覧](https://karakuri-apps.karakurikissa.workers.dev/apps) |
+| フォルダーリコール | 開いているフォルダを記録して復元 | [アプリ一覧](https://karakuri-apps.karakurikissa.workers.dev/apps) |
 
 [3D・DCCツール一覧](https://karakuri-tools.karakurikissa.workers.dev/) ／ [アプリ・Webツール一覧](https://karakuri-apps.karakurikissa.workers.dev/)
 
